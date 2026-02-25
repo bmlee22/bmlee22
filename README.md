@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+I am a biochemistry major and a statistics minor at St. Lawrence University in Canton, NY. 🎓
+
+On campus, I am a member of the men's soccer team ⚽, our campus emergency response team 🚑, and a club that provides community members with one healthy, cost-free meal a week 🥘.
+
+
 <!--
 **bmlee22/bmlee22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
